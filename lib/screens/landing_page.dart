@@ -45,7 +45,9 @@ class LandingPage extends StatelessWidget {
                 ElevatedButton(
                   style:ElevatedButton.styleFrom
                   (
-                    backgroundColor:Colors.blueAccent
+                    backgroundColor:Color(0xFF09248C),
+                    elevation: 10,
+                    minimumSize: const Size(double.infinity, 55),
                   ),
                   onPressed: ()
                   {
@@ -57,7 +59,7 @@ class LandingPage extends StatelessWidget {
                     style:GoogleFonts.robotoSlab
                     (
                       fontSize: 26,
-                      color: Colors.black
+                      color: Colors.white
                     )
                   )
                 ),
@@ -65,8 +67,9 @@ class LandingPage extends StatelessWidget {
                 OutlinedButton(
                   style:OutlinedButton.styleFrom
                   (
-                    backgroundColor:Colors.blueAccent,
-                    side:BorderSide.none
+                    backgroundColor:Color(0xFF09248C),
+                    side:BorderSide.none,
+                    minimumSize: const Size(double.infinity, 55),
                   ),
                   onPressed: ()
                   {
@@ -78,7 +81,7 @@ class LandingPage extends StatelessWidget {
                     style:GoogleFonts.robotoSlab
                     (
                       fontSize: 26,
-                      color: Colors.black
+                      color: Colors.white
                     )
                   )
                 ),
