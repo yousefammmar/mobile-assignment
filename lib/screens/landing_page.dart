@@ -11,6 +11,10 @@ class LandingPage extends StatelessWidget {
     return 
     Scaffold
     (
+      appBar: AppBar
+      (
+        backgroundColor: Color(0xFF09248C),
+      ), 
       body:
       SafeArea(
         child: Center(
