@@ -1,6 +1,6 @@
 import "package:flutter/material.dart";
 import 'package:google_fonts/google_fonts.dart';
-
+import '../routes/app_route.dart';
 class BottomNavBar extends StatelessWidget
 {
   final int currentIndex;
@@ -34,7 +34,7 @@ class BottomNavBar extends StatelessWidget
         }
         else if (index == 2)
         {
-          Navigator.pushNamed(context, '/qrCode');
+          Navigator.pushNamed(context, AppRoutes.qrCode);
         }
       },
       items: 

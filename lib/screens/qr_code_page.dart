@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import '../core/bottom_nav_bar.dart';
 
-class QrCodePage extends StatelessWidget
+class QRCodePage extends StatelessWidget
 {
-  const QrCodePage({super.key});
+  const QRCodePage({super.key});
   @override 
   Widget build (context)
   {
@@ -73,7 +74,8 @@ class QrCodePage extends StatelessWidget
             ),
           ],
         )
-      )
+      ),
+      bottomNavigationBar: const BottomNavBar(currentIndex: 2),
     );
   }
 }

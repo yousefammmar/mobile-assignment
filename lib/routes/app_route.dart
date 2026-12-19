@@ -15,6 +15,6 @@ class AppRoutes {
     landing: (context) => const LandingPage(),
     signup: (context) =>  SignUpPage(),
     busSchedule: (context) =>  BusSchedulePage(),
-    // qrCode: (context) =>  QRCodePage(),
+    qrCode: (context) =>  QRCodePage(),
   };
 }
