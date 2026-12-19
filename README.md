@@ -2,6 +2,8 @@
 
 A new Flutter project.
 
+**👉 [How to build this app: the animated step-by-step guide](BUILD_GUIDE.md)**
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
