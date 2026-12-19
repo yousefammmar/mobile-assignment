@@ -55,11 +55,7 @@ class BusScheduleCard extends StatelessWidget
           Row
           (
             crossAxisAlignment: CrossAxisAlignment.start,
-            children: 
-            [
-              Row
-              (
-                crossAxisAlignment:CrossAxisAlignment.start,
+
                 children:
                 [
                   Icon
@@ -112,8 +108,6 @@ class BusScheduleCard extends StatelessWidget
               )
             ],
           )
-        ]
-      ),
     );
   }
 
